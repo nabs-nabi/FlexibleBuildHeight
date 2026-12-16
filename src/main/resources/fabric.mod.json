@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "flexible_build_height",
+  "version": "1.0.8",
+  "name": "Flexible Build Height",
+  "description": "Adjust the lower and upper building limits in game.",
+  "environment": "*",
+  "entrypoints": { "main": ["io.github.flexibleheight.BuildHeight"] },
+  "mixins": ["flexible_build_height.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-command-api-v2": "*"
+  }
+}

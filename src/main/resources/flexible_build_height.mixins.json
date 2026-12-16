@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "io.github.flexibleheight.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["WorldHeightMixin", "WorldPackSourceMixin", "WorldPackConfigMixin", "WorldRegistryResources", "WorldBoundsMixin", "SparseChunkStorageMixin", "SparseChunkSectionsMixin", "LevelChunkSectionsMixin", "BlockPlacementMixin", "SetBlockMixin", "FillMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
